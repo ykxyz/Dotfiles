@@ -1,0 +1,16 @@
+// Settings in here override those in "Default/Preferences.sublime-settings",
+// and are overridden in turn by syntax-specific settings.
+{
+	
+	"draw_title_bar": false,
+ "gtk_client_side_window_decorations": false,
+
+	"font_size": 9,
+	"ignored_packages":
+	[
+		"Vintage",
+	],
+	"index_files": true,
+	"color_scheme": "Packages/1337 Color Scheme/1337.tmTheme",
+	"theme": "Adaptive.sublime-theme",
+}

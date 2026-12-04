@@ -1,0 +1,5 @@
+
+// Live Server Settings
+{
+	"browser": "/usr/bin/thorium-browser",
+}

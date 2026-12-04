@@ -1,0 +1,25 @@
+{
+	"installed_packages":
+	[
+		"0x0",
+		"1337 Color Scheme",
+		"Alpen Color Scheme",
+		"HTML5",
+		"HTMLAttributes",
+		"HTMLBeautify",
+		"JavaScript Completions",
+		"LiveServer",
+		"Package Control",
+		"Theme - Seti Monokai",
+		"Theme - Soda",
+		"Theme - Soda SolarizedDark",
+		"Theme - SoDaReloaded",
+	],
+	"in_process_packages":
+	[
+	],
+	"repositories":
+	[
+		"https://github.com/buymeasoda/soda-theme"
+	],
+}
