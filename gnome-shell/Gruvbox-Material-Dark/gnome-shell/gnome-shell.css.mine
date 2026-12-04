@@ -1,0 +1,1128 @@
+#panel {
+  background-color: #1d2021 !important;
+  color: #d4be98 !important;
+  font-size: 11px !important;
+  height: 22px !important;
+  box-shadow: inset 0 -1px 0 #3c3836 !important;
+}
+
+#panel .panel-button,
+#panel .panel-button StLabel,
+#panel .panel-button StIcon {
+  color: #d4be98 !important;
+  font-size: 11px !important;
+  -natural-hpadding: 6px !important;
+  -minimum-hpadding: 4px !important;
+}
+
+#panel .panel-button StIcon {
+  icon-size: 14px !important;
+}
+
+#panel .panel-button:hover {
+  background-color: #fbf1c7 !important;
+  color: #ea6962 !important;
+}
+
+#panel .panel-button:active,
+#panel .panel-button:checked {
+  background-color: #3c3836 !important;
+  color: #a9b665 !important;
+}
+
+/* Simple Pleasures / maximized window buttons on the top bar */
+#panel .panel-button .window-button,
+#panel .panel-button StButton,
+#panel .panel-button StIcon {
+  color: #d4be98 !important;
+  icon-size: 13px !important;
+}
+
+#panel .panel-button StButton:hover,
+#panel .panel-button .window-button:hover {
+  background-color: #fbf1c7 !important;
+  color: #ea6962 !important;
+  border-radius: 4px !important;
+}
+
+#panel .panel-button StButton:active,
+#panel .panel-button .window-button:active {
+  background-color: #3c3836 !important;
+  color: #a9b665 !important;
+}
+
+/* Gruvbox Material Dark - GNOME Quick Settings */
+
+.quick-settings {
+    background-color: #3c3836;
+    color: #d4be98;
+    border-radius: 18px;
+}
+
+.quick-settings-grid {
+    background-color: transparent;
+}
+
+/* Toggle buttons */
+.quick-settings .quick-toggle {
+    background-color: #504945;
+    color: #d4be98;
+    border: 1px solid rgba(212, 190, 152, 0.08);
+}
+
+.quick-settings .quick-toggle:checked {
+    background-color: #7c6f64 !important;
+    color: #d4be98 !important;
+}
+
+.quick-settings .quick-toggle StIcon,
+.quick-settings .quick-toggle .quick-toggle-icon {
+    color: #d4be98;
+}
+
+.quick-settings .quick-toggle:checked StIcon,
+.quick-settings .quick-toggle:checked .quick-toggle-icon,
+.quick-settings .quick-toggle:checked .quick-toggle-label {
+    color: #d4be98 !important;
+}
+
+/* Hover and pressed states */
+.quick-settings .quick-toggle:hover {
+    background-color: #665c54;
+}
+
+.quick-settings .quick-toggle:checked:hover {
+    background-color: #928374 !important;
+}
+
+/* Split toggle arrows */
+.quick-settings .quick-toggle-arrow-button {
+    background-color: #3c3836;
+    color: #d4be98;
+}
+
+.quick-settings .quick-toggle-arrow-button:hover {
+    background-color: #665c54;
+}
+
+/* Expanded Wi-Fi and Bluetooth menus */
+.quick-settings .quick-toggle-menu {
+    background-color: #3c3836;
+    color: #d4be98;
+    border: 1px solid #504945;
+}
+
+.quick-settings .quick-toggle-menu StIcon {
+    color: #d4be98;
+}
+
+/* Brightness and volume sliders */
+.quick-settings .quick-slider {
+    color: #d4be98;
+}
+
+.quick-settings .quick-slider .slider {
+    -barlevel-background-color: #665c54;
+    -barlevel-active-background-color: #a89984;
+    -barlevel-overdrive-color: #ea6962;
+    -slider-handle-radius: 7px;
+}
+
+.quick-settings .quick-slider .icon-button {
+    background-color: transparent;
+    color: #d4be98;
+}
+
+.quick-settings .quick-slider .icon-button:hover {
+    background-color: #504945;
+    color: #d4be98;
+}
+
+.quick-settings .quick-slider .icon-button:active {
+    background-color: #7c6f64;
+    color: #d4be98;
+}
+
+/* General icons and labels */
+.quick-settings StIcon,
+.quick-settings .quick-toggle-label {
+    color: #d4be98;
+}
+
+/* System buttons */
+.quick-settings .icon-button {
+    color: #d4be98;
+}
+
+.quick-settings .icon-button:hover {
+    background-color: #504945;
+    color: #d4be98;
+}
+/* Gruvbox Material Dark - GNOME Quick Settings */
+
+.quick-settings {
+    background-color: #3c3836;
+    color: #d4be98;
+    border-radius: 18px;
+}
+
+.quick-settings-grid {
+    background-color: transparent;
+}
+
+/* Toggle buttons */
+.quick-settings .quick-toggle {
+    background-color: #504945;
+    color: #d4be98;
+    border: 1px solid rgba(212, 190, 152, 0.08);
+}
+
+.quick-settings .quick-toggle:checked {
+    background-color: #7c6f64 !important;
+    color: #d4be98 !important;
+}
+
+.quick-settings .quick-toggle StIcon,
+.quick-settings .quick-toggle .quick-toggle-icon {
+    color: #d4be98;
+}
+
+.quick-settings .quick-toggle:checked StIcon,
+.quick-settings .quick-toggle:checked .quick-toggle-icon,
+.quick-settings .quick-toggle:checked .quick-toggle-label {
+    color: #d4be98 !important;
+}
+
+/* Hover and pressed states */
+.quick-settings .quick-toggle:hover {
+    background-color: #665c54;
+}
+
+.quick-settings .quick-toggle:checked:hover {
+    background-color: #928374 !important;
+}
+
+/* Split toggle arrows */
+.quick-settings .quick-toggle-arrow-button {
+    background-color: #3c3836;
+    color: #d4be98;
+}
+
+.quick-settings .quick-toggle-arrow-button:hover {
+    background-color: #665c54;
+}
+
+/* Expanded Wi-Fi and Bluetooth menus */
+.quick-settings .quick-toggle-menu {
+    background-color: #3c3836;
+    color: #d4be98;
+    border: 1px solid #504945;
+}
+
+.quick-settings .quick-toggle-menu StIcon {
+    color: #d4be98;
+}
+
+/* Brightness and volume sliders */
+.quick-settings .quick-slider {
+    color: #d4be98;
+}
+
+.quick-settings .quick-slider .slider {
+    -barlevel-background-color: #665c54;
+    -barlevel-active-background-color: #a89984;
+    -barlevel-overdrive-color: #ea6962;
+    -slider-handle-radius: 7px;
+}
+
+.quick-settings .quick-slider .icon-button {
+    background-color: transparent;
+    color: #d4be98;
+}
+
+.quick-settings .quick-slider .icon-button:hover {
+    background-color: #504945;
+    color: #d4be98;
+}
+
+.quick-settings .quick-slider .icon-button:active {
+    background-color: #7c6f64;
+    color: #d4be98;
+}
+
+/* General icons and labels */
+.quick-settings StIcon,
+.quick-settings .quick-toggle-label {
+    color: #d4be98;
+}
+
+/* System buttons */
+.quick-settings .icon-button {
+    color: #d4be98;
+}
+
+.quick-settings .icon-button:hover {
+    background-color: #504945;
+    color: #d4be98;
+}
+
+/* Uniform Gruvbox quick setting buttons */
+
+.quick-settings .quick-toggle,
+.quick-settings .quick-toggle:checked,
+.quick-settings .quick-toggle-arrow-button,
+.quick-settings .quick-toggle-arrow-button:checked {
+    background-color: #7c6f64 !important;
+    color: #d4be98 !important;
+    border-color: transparent !important;
+}
+
+/* Remove blue from split-button arrows */
+.quick-settings .quick-toggle-arrow-button,
+.quick-settings .quick-toggle-arrow-button StIcon {
+    background-color: #7c6f64 !important;
+    color: #d4be98 !important;
+}
+
+/* Keep hover consistent */
+.quick-settings .quick-toggle:hover,
+.quick-settings .quick-toggle-arrow-button:hover {
+    background-color: #928374 !important;
+    color: #d4be98 !important;
+}
+
+.quick-settings .quick-toggle StIcon,
+.quick-settings .quick-toggle-arrow-button StIcon,
+.quick-settings .quick-toggle .quick-toggle-label {
+    color: #d4be98 !important;
+}
+/* Gruvbox Material Dark - GNOME Quick Settings */
+
+.quick-settings {
+    background-color: #3c3836;
+    color: #d4be98;
+    border-radius: 18px;
+}
+
+.quick-settings-grid {
+    background-color: transparent;
+}
+
+/* Toggle buttons */
+.quick-settings .quick-toggle {
+    background-color: #504945;
+    color: #d4be98;
+    border: 1px solid rgba(212, 190, 152, 0.08);
+}
+
+.quick-settings .quick-toggle:checked {
+    background-color: #7c6f64 !important;
+    color: #d4be98 !important;
+}
+
+.quick-settings .quick-toggle StIcon,
+.quick-settings .quick-toggle .quick-toggle-icon {
+    color: #d4be98;
+}
+
+.quick-settings .quick-toggle:checked StIcon,
+.quick-settings .quick-toggle:checked .quick-toggle-icon,
+.quick-settings .quick-toggle:checked .quick-toggle-label {
+    color: #d4be98 !important;
+}
+
+/* Hover and pressed states */
+.quick-settings .quick-toggle:hover {
+    background-color: #665c54;
+}
+
+.quick-settings .quick-toggle:checked:hover {
+    background-color: #928374 !important;
+}
+
+/* Split toggle arrows */
+.quick-settings .quick-toggle-arrow-button {
+    background-color: #3c3836;
+    color: #d4be98;
+}
+
+.quick-settings .quick-toggle-arrow-button:hover {
+    background-color: #665c54;
+}
+
+/* Expanded Wi-Fi and Bluetooth menus */
+.quick-settings .quick-toggle-menu {
+    background-color: #3c3836;
+    color: #d4be98;
+    border: 1px solid #504945;
+}
+
+.quick-settings .quick-toggle-menu StIcon {
+    color: #d4be98;
+}
+
+/* Brightness and volume sliders */
+.quick-settings .quick-slider {
+    color: #d4be98;
+}
+
+.quick-settings .quick-slider .slider {
+    -barlevel-background-color: #665c54;
+    -barlevel-active-background-color: #a89984;
+    -barlevel-overdrive-color: #ea6962;
+    -slider-handle-radius: 7px;
+}
+
+.quick-settings .quick-slider .icon-button {
+    background-color: transparent;
+    color: #d4be98;
+}
+
+.quick-settings .quick-slider .icon-button:hover {
+    background-color: #504945;
+    color: #d4be98;
+}
+
+.quick-settings .quick-slider .icon-button:active {
+    background-color: #7c6f64;
+    color: #d4be98;
+}
+
+/* General icons and labels */
+.quick-settings StIcon,
+.quick-settings .quick-toggle-label {
+    color: #d4be98;
+}
+
+/* System buttons */
+.quick-settings .icon-button {
+    color: #d4be98;
+}
+
+.quick-settings .icon-button:hover {
+    background-color: #504945;
+    color: #d4be98;
+}
+
+/* Uniform Gruvbox quick setting buttons */
+
+.quick-settings .quick-toggle,
+.quick-settings .quick-toggle:checked,
+.quick-settings .quick-toggle-arrow-button,
+.quick-settings .quick-toggle-arrow-button:checked {
+    background-color: #7c6f64 !important;
+    color: #d4be98 !important;
+    border-color: transparent !important;
+}
+
+/* Remove blue from split-button arrows */
+.quick-settings .quick-toggle-arrow-button,
+.quick-settings .quick-toggle-arrow-button StIcon {
+    background-color: #7c6f64 !important;
+    color: #d4be98 !important;
+}
+
+/* Keep hover consistent */
+.quick-settings .quick-toggle:hover,
+.quick-settings .quick-toggle-arrow-button:hover {
+    background-color: #928374 !important;
+    color: #d4be98 !important;
+}
+
+.quick-settings .quick-toggle StIcon,
+.quick-settings .quick-toggle-arrow-button StIcon,
+.quick-settings .quick-toggle .quick-toggle-label {
+    color: #d4be98 !important;
+}
+
+/* Gruvbox split-toggle arrow buttons */
+
+.quick-settings .quick-toggle-arrow-button {
+    background-color: #928374 !important;
+    color: #d4be98 !important;
+    border-color: transparent !important;
+}
+
+.quick-settings .quick-toggle-arrow-button StIcon {
+    color: #d4be98 !important;
+}
+
+.quick-settings .quick-toggle-arrow-button:hover {
+    background-color: #a89984 !important;
+    color: #d4be98 !important;
+}
+
+.quick-settings .quick-toggle-arrow-button:active {
+    background-color: #a89984 !important;
+}
+/* Gruvbox Material Dark - GNOME Quick Settings */
+
+.quick-settings {
+    background-color: #3c3836;
+    color: #d4be98;
+    border-radius: 18px;
+}
+
+.quick-settings-grid {
+    background-color: transparent;
+}
+
+/* Toggle buttons */
+.quick-settings .quick-toggle {
+    background-color: #504945;
+    color: #d4be98;
+    border: 1px solid rgba(212, 190, 152, 0.08);
+}
+
+.quick-settings .quick-toggle:checked {
+    background-color: #7c6f64 !important;
+    color: #d4be98 !important;
+}
+
+.quick-settings .quick-toggle StIcon,
+.quick-settings .quick-toggle .quick-toggle-icon {
+    color: #d4be98;
+}
+
+.quick-settings .quick-toggle:checked StIcon,
+.quick-settings .quick-toggle:checked .quick-toggle-icon,
+.quick-settings .quick-toggle:checked .quick-toggle-label {
+    color: #d4be98 !important;
+}
+
+/* Hover and pressed states */
+.quick-settings .quick-toggle:hover {
+    background-color: #665c54;
+}
+
+.quick-settings .quick-toggle:checked:hover {
+    background-color: #928374 !important;
+}
+
+/* Split toggle arrows */
+.quick-settings .quick-toggle-arrow-button {
+    background-color: #3c3836;
+    color: #d4be98;
+}
+
+.quick-settings .quick-toggle-arrow-button:hover {
+    background-color: #665c54;
+}
+
+/* Expanded Wi-Fi and Bluetooth menus */
+.quick-settings .quick-toggle-menu {
+    background-color: #3c3836;
+    color: #d4be98;
+    border: 1px solid #504945;
+}
+
+.quick-settings .quick-toggle-menu StIcon {
+    color: #d4be98;
+}
+
+/* Brightness and volume sliders */
+.quick-settings .quick-slider {
+    color: #d4be98;
+}
+
+.quick-settings .quick-slider .slider {
+    -barlevel-background-color: #665c54;
+    -barlevel-active-background-color: #a89984;
+    -barlevel-overdrive-color: #ea6962;
+    -slider-handle-radius: 7px;
+}
+
+.quick-settings .quick-slider .icon-button {
+    background-color: transparent;
+    color: #d4be98;
+}
+
+.quick-settings .quick-slider .icon-button:hover {
+    background-color: #504945;
+    color: #d4be98;
+}
+
+.quick-settings .quick-slider .icon-button:active {
+    background-color: #7c6f64;
+    color: #d4be98;
+}
+
+/* General icons and labels */
+.quick-settings StIcon,
+.quick-settings .quick-toggle-label {
+    color: #d4be98;
+}
+
+/* System buttons */
+.quick-settings .icon-button {
+    color: #d4be98;
+}
+
+.quick-settings .icon-button:hover {
+    background-color: #504945;
+    color: #d4be98;
+}
+
+/* Uniform Gruvbox quick setting buttons */
+
+.quick-settings .quick-toggle,
+.quick-settings .quick-toggle:checked,
+.quick-settings .quick-toggle-arrow-button,
+.quick-settings .quick-toggle-arrow-button:checked {
+    background-color: #7c6f64 !important;
+    color: #d4be98 !important;
+    border-color: transparent !important;
+}
+
+/* Remove blue from split-button arrows */
+.quick-settings .quick-toggle-arrow-button,
+.quick-settings .quick-toggle-arrow-button StIcon {
+    background-color: #7c6f64 !important;
+    color: #d4be98 !important;
+}
+
+/* Keep hover consistent */
+.quick-settings .quick-toggle:hover,
+.quick-settings .quick-toggle-arrow-button:hover {
+    background-color: #928374 !important;
+    color: #d4be98 !important;
+}
+
+.quick-settings .quick-toggle StIcon,
+.quick-settings .quick-toggle-arrow-button StIcon,
+.quick-settings .quick-toggle .quick-toggle-label {
+    color: #d4be98 !important;
+}
+
+/* Gruvbox split-toggle arrow buttons */
+
+.quick-settings .quick-toggle-arrow-button {
+    background-color: #928374 !important;
+    color: #d4be98 !important;
+    border-color: transparent !important;
+}
+
+.quick-settings .quick-toggle-arrow-button StIcon {
+    color: #d4be98 !important;
+}
+
+.quick-settings .quick-toggle-arrow-button:hover {
+    background-color: #a89984 !important;
+    color: #d4be98 !important;
+}
+
+.quick-settings .quick-toggle-arrow-button:active {
+    background-color: #a89984 !important;
+}
+
+/* GNOME 50 - split toggle arrow */
+
+.quick-settings .quick-menu-toggle .quick-toggle-arrow-button {
+    background-color: #928374 !important;
+    color: #d4be98 !important;
+    border-color: transparent !important;
+    box-shadow: none !important;
+}
+
+.quick-settings .quick-menu-toggle .quick-toggle-arrow {
+    background-color: transparent !important;
+    color: #d4be98 !important;
+}
+
+.quick-settings .quick-menu-toggle .quick-toggle-arrow-button:hover {
+    background-color: #a89984 !important;
+}
+
+.quick-settings .quick-menu-toggle .quick-toggle-arrow-button:focus,
+.quick-settings .quick-menu-toggle .quick-toggle-arrow-button:active {
+    background-color: #a89984 !important;
+}
+/* Gruvbox Material Dark - GNOME Quick Settings */
+
+.quick-settings {
+    background-color: #3c3836;
+    color: #d4be98;
+    border-radius: 18px;
+}
+
+.quick-settings-grid {
+    background-color: transparent;
+}
+
+/* Toggle buttons */
+.quick-settings .quick-toggle {
+    background-color: #504945;
+    color: #d4be98;
+    border: 1px solid rgba(212, 190, 152, 0.08);
+}
+
+.quick-settings .quick-toggle:checked {
+    background-color: #7c6f64 !important;
+    color: #d4be98 !important;
+}
+
+.quick-settings .quick-toggle StIcon,
+.quick-settings .quick-toggle .quick-toggle-icon {
+    color: #d4be98;
+}
+
+.quick-settings .quick-toggle:checked StIcon,
+.quick-settings .quick-toggle:checked .quick-toggle-icon,
+.quick-settings .quick-toggle:checked .quick-toggle-label {
+    color: #d4be98 !important;
+}
+
+/* Hover and pressed states */
+.quick-settings .quick-toggle:hover {
+    background-color: #665c54;
+}
+
+.quick-settings .quick-toggle:checked:hover {
+    background-color: #928374 !important;
+}
+
+/* Split toggle arrows */
+.quick-settings .quick-toggle-arrow-button {
+    background-color: #3c3836;
+    color: #d4be98;
+}
+
+.quick-settings .quick-toggle-arrow-button:hover {
+    background-color: #665c54;
+}
+
+/* Expanded Wi-Fi and Bluetooth menus */
+.quick-settings .quick-toggle-menu {
+    background-color: #3c3836;
+    color: #d4be98;
+    border: 1px solid #504945;
+}
+
+.quick-settings .quick-toggle-menu StIcon {
+    color: #d4be98;
+}
+
+/* Brightness and volume sliders */
+.quick-settings .quick-slider {
+    color: #d4be98;
+}
+
+.quick-settings .quick-slider .slider {
+    -barlevel-background-color: #665c54;
+    -barlevel-active-background-color: #a89984;
+    -barlevel-overdrive-color: #ea6962;
+    -slider-handle-radius: 7px;
+}
+
+.quick-settings .quick-slider .icon-button {
+    background-color: transparent;
+    color: #d4be98;
+}
+
+.quick-settings .quick-slider .icon-button:hover {
+    background-color: #504945;
+    color: #d4be98;
+}
+
+.quick-settings .quick-slider .icon-button:active {
+    background-color: #7c6f64;
+    color: #d4be98;
+}
+
+/* General icons and labels */
+.quick-settings StIcon,
+.quick-settings .quick-toggle-label {
+    color: #d4be98;
+}
+
+/* System buttons */
+.quick-settings .icon-button {
+    color: #d4be98;
+}
+
+.quick-settings .icon-button:hover {
+    background-color: #504945;
+    color: #d4be98;
+}
+
+/* Uniform Gruvbox quick setting buttons */
+
+.quick-settings .quick-toggle,
+.quick-settings .quick-toggle:checked,
+.quick-settings .quick-toggle-arrow-button,
+.quick-settings .quick-toggle-arrow-button:checked {
+    background-color: #7c6f64 !important;
+    color: #d4be98 !important;
+    border-color: transparent !important;
+}
+
+/* Remove blue from split-button arrows */
+.quick-settings .quick-toggle-arrow-button,
+.quick-settings .quick-toggle-arrow-button StIcon {
+    background-color: #7c6f64 !important;
+    color: #d4be98 !important;
+}
+
+/* Keep hover consistent */
+.quick-settings .quick-toggle:hover,
+.quick-settings .quick-toggle-arrow-button:hover {
+    background-color: #928374 !important;
+    color: #d4be98 !important;
+}
+
+.quick-settings .quick-toggle StIcon,
+.quick-settings .quick-toggle-arrow-button StIcon,
+.quick-settings .quick-toggle .quick-toggle-label {
+    color: #d4be98 !important;
+}
+
+/* Gruvbox split-toggle arrow buttons */
+
+.quick-settings .quick-toggle-arrow-button {
+    background-color: #928374 !important;
+    color: #d4be98 !important;
+    border-color: transparent !important;
+}
+
+.quick-settings .quick-toggle-arrow-button StIcon {
+    color: #d4be98 !important;
+}
+
+.quick-settings .quick-toggle-arrow-button:hover {
+    background-color: #a89984 !important;
+    color: #d4be98 !important;
+}
+
+.quick-settings .quick-toggle-arrow-button:active {
+    background-color: #a89984 !important;
+}
+
+/* GNOME 50 - split toggle arrow */
+
+.quick-settings .quick-menu-toggle .quick-toggle-arrow-button {
+    background-color: #928374 !important;
+    color: #d4be98 !important;
+    border-color: transparent !important;
+    box-shadow: none !important;
+}
+
+.quick-settings .quick-menu-toggle .quick-toggle-arrow {
+    background-color: transparent !important;
+    color: #d4be98 !important;
+}
+
+.quick-settings .quick-menu-toggle .quick-toggle-arrow-button:hover {
+    background-color: #a89984 !important;
+}
+
+.quick-settings .quick-menu-toggle .quick-toggle-arrow-button:focus,
+.quick-settings .quick-menu-toggle .quick-toggle-arrow-button:active {
+    background-color: #a89984 !important;
+}
+
+/* Wi-Fi, Bluetooth and Keyboard menu arrow segments */
+
+.quick-settings .quick-menu-toggle .quick-toggle-arrow-button,
+.quick-settings .quick-menu-toggle .quick-toggle-arrow-button:hover,
+.quick-settings .quick-menu-toggle .quick-toggle-arrow-button:focus,
+.quick-settings .quick-menu-toggle .quick-toggle-arrow-button:active {
+    background-color: #665c54 !important;
+    color: #d4be98 !important;
+    border-color: transparent !important;
+    box-shadow: none !important;
+}
+
+.quick-settings .quick-menu-toggle .quick-toggle-arrow,
+.quick-settings .quick-menu-toggle .quick-toggle-arrow:hover {
+    background-color: #665c54 !important;
+    color: #d4be98 !important;
+}
+/* Gruvbox Material Dark - GNOME Quick Settings */
+
+.quick-settings {
+    background-color: #3c3836;
+    color: #d4be98;
+    border-radius: 18px;
+}
+
+.quick-settings-grid {
+    background-color: transparent;
+}
+
+/* Toggle buttons */
+.quick-settings .quick-toggle {
+    background-color: #504945;
+    color: #d4be98;
+    border: 1px solid rgba(212, 190, 152, 0.08);
+}
+
+.quick-settings .quick-toggle:checked {
+    background-color: #7c6f64 !important;
+    color: #d4be98 !important;
+}
+
+.quick-settings .quick-toggle StIcon,
+.quick-settings .quick-toggle .quick-toggle-icon {
+    color: #d4be98;
+}
+
+.quick-settings .quick-toggle:checked StIcon,
+.quick-settings .quick-toggle:checked .quick-toggle-icon,
+.quick-settings .quick-toggle:checked .quick-toggle-label {
+    color: #d4be98 !important;
+}
+
+/* Hover and pressed states */
+.quick-settings .quick-toggle:hover {
+    background-color: #665c54;
+}
+
+.quick-settings .quick-toggle:checked:hover {
+    background-color: #928374 !important;
+}
+
+/* Split toggle arrows */
+.quick-settings .quick-toggle-arrow-button {
+    background-color: #3c3836;
+    color: #d4be98;
+}
+
+.quick-settings .quick-toggle-arrow-button:hover {
+    background-color: #665c54;
+}
+
+/* Expanded Wi-Fi and Bluetooth menus */
+.quick-settings .quick-toggle-menu {
+    background-color: #3c3836;
+    color: #d4be98;
+    border: 1px solid #504945;
+}
+
+.quick-settings .quick-toggle-menu StIcon {
+    color: #d4be98;
+}
+
+/* Brightness and volume sliders */
+.quick-settings .quick-slider {
+    color: #d4be98;
+}
+
+.quick-settings .quick-slider .slider {
+    -barlevel-background-color: #665c54;
+    -barlevel-active-background-color: #a89984;
+    -barlevel-overdrive-color: #ea6962;
+    -slider-handle-radius: 7px;
+}
+
+.quick-settings .quick-slider .icon-button {
+    background-color: transparent;
+    color: #d4be98;
+}
+
+.quick-settings .quick-slider .icon-button:hover {
+    background-color: #504945;
+    color: #d4be98;
+}
+
+.quick-settings .quick-slider .icon-button:active {
+    background-color: #7c6f64;
+    color: #d4be98;
+}
+
+/* General icons and labels */
+.quick-settings StIcon,
+.quick-settings .quick-toggle-label {
+    color: #d4be98;
+}
+
+/* System buttons */
+.quick-settings .icon-button {
+    color: #d4be98;
+}
+
+.quick-settings .icon-button:hover {
+    background-color: #504945;
+    color: #d4be98;
+}
+
+/* Uniform Gruvbox quick setting buttons */
+
+.quick-settings .quick-toggle,
+.quick-settings .quick-toggle:checked,
+.quick-settings .quick-toggle-arrow-button,
+.quick-settings .quick-toggle-arrow-button:checked {
+    background-color: #7c6f64 !important;
+    color: #d4be98 !important;
+    border-color: transparent !important;
+}
+
+/* Remove blue from split-button arrows */
+.quick-settings .quick-toggle-arrow-button,
+.quick-settings .quick-toggle-arrow-button StIcon {
+    background-color: #7c6f64 !important;
+    color: #d4be98 !important;
+}
+
+/* Keep hover consistent */
+.quick-settings .quick-toggle:hover,
+.quick-settings .quick-toggle-arrow-button:hover {
+    background-color: #928374 !important;
+    color: #d4be98 !important;
+}
+
+.quick-settings .quick-toggle StIcon,
+.quick-settings .quick-toggle-arrow-button StIcon,
+.quick-settings .quick-toggle .quick-toggle-label {
+    color: #d4be98 !important;
+}
+
+/* Gruvbox split-toggle arrow buttons */
+
+.quick-settings .quick-toggle-arrow-button {
+    background-color: #928374 !important;
+    color: #d4be98 !important;
+    border-color: transparent !important;
+}
+
+.quick-settings .quick-toggle-arrow-button StIcon {
+    color: #d4be98 !important;
+}
+
+.quick-settings .quick-toggle-arrow-button:hover {
+    background-color: #a89984 !important;
+    color: #d4be98 !important;
+}
+
+.quick-settings .quick-toggle-arrow-button:active {
+    background-color: #a89984 !important;
+}
+
+/* GNOME 50 - split toggle arrow */
+
+.quick-settings .quick-menu-toggle .quick-toggle-arrow-button {
+    background-color: #928374 !important;
+    color: #d4be98 !important;
+    border-color: transparent !important;
+    box-shadow: none !important;
+}
+
+.quick-settings .quick-menu-toggle .quick-toggle-arrow {
+    background-color: transparent !important;
+    color: #d4be98 !important;
+}
+
+.quick-settings .quick-menu-toggle .quick-toggle-arrow-button:hover {
+    background-color: #a89984 !important;
+}
+
+.quick-settings .quick-menu-toggle .quick-toggle-arrow-button:focus,
+.quick-settings .quick-menu-toggle .quick-toggle-arrow-button:active {
+    background-color: #a89984 !important;
+}
+
+/* Wi-Fi, Bluetooth and Keyboard menu arrow segments */
+
+.quick-settings .quick-menu-toggle .quick-toggle-arrow-button,
+.quick-settings .quick-menu-toggle .quick-toggle-arrow-button:hover,
+.quick-settings .quick-menu-toggle .quick-toggle-arrow-button:focus,
+.quick-settings .quick-menu-toggle .quick-toggle-arrow-button:active {
+    background-color: #665c54 !important;
+    color: #d4be98 !important;
+    border-color: transparent !important;
+    box-shadow: none !important;
+}
+
+.quick-settings .quick-menu-toggle .quick-toggle-arrow,
+.quick-settings .quick-menu-toggle .quick-toggle-arrow:hover {
+    background-color: #665c54 !important;
+    color: #d4be98 !important;
+}
+
+/* Muted Gruvbox arrow text and icons */
+
+.quick-settings .quick-menu-toggle .quick-toggle-arrow-button,
+.quick-settings .quick-menu-toggle .quick-toggle-arrow-button StIcon,
+.quick-settings .quick-menu-toggle .quick-toggle-arrow,
+.quick-settings .quick-menu-toggle .quick-toggle-arrow StIcon {
+    color: #bdae93 !important;
+}
+
+.quick-settings .quick-menu-toggle .quick-toggle-arrow-button {
+    background-color: #665c54 !important;
+}
+
+
+/* Gruvbox Material Dark - Unified Quick Settings */
+
+.quick-settings {
+    background-color: #3c3836 !important;
+    color: #bdae93 !important;
+}
+
+/* All quick setting buttons */
+.quick-settings .quick-toggle,
+.quick-settings .quick-menu-toggle,
+.quick-settings .quick-toggle-arrow-button {
+    background-color: #665c54 !important;
+    color: #bdae93 !important;
+    border-color: transparent !important;
+    box-shadow: none !important;
+}
+
+/* Active buttons */
+.quick-settings .quick-toggle:checked {
+    background-color: #7c6f64 !important;
+    color: #bdae93 !important;
+}
+
+/* Hover */
+.quick-settings .quick-toggle:hover,
+.quick-settings .quick-toggle-arrow-button:hover {
+    background-color: #7c6f64 !important;
+    color: #bdae93 !important;
+}
+
+/* Icons and labels */
+.quick-settings StIcon,
+.quick-settings .quick-toggle-label,
+.quick-settings .quick-toggle-arrow {
+    color: #bdae93 !important;
+}
+
+/* Sliders */
+.quick-settings .quick-slider {
+    color: #bdae93 !important;
+}
+
+.quick-settings .quick-slider .slider {
+    -barlevel-background-color: #504945;
+    -barlevel-active-background-color: #a89984;
+}
+
+/* Expanded menus */
+.quick-settings .quick-toggle-menu {
+    background-color: #3c3836 !important;
+    color: #bdae93 !important;
+}
+
+.quick-settings .quick-toggle-menu StIcon {
+    color: #bdae93 !important;
+}
+
+
+
+/* All quick settings toggles match Night Light */
+.quick-settings .quick-toggle:checked,
+.quick-settings .quick-menu-toggle:checked .quick-toggle,
+.quick-settings .quick-menu-toggle:checked .quick-toggle-arrow,
+.quick-settings .quick-menu-toggle .quick-toggle:checked,
+.quick-settings .quick-menu-toggle .quick-toggle-arrow:checked {
+  background-color: #d8a657 !important;
+  color: #fbf1c7 !important;
+}
+.quick-settings .quick-toggle:checked StIcon,
+.quick-settings .quick-toggle:checked StLabel,
+.quick-settings .quick-menu-toggle:checked StIcon,
+.quick-settings .quick-menu-toggle:checked StLabel {
+  color: #282828;
+}

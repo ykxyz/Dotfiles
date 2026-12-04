@@ -1,0 +1,58 @@
+
+/* Gruvbox Material Dark - Unified Quick Settings */
+
+.quick-settings {
+    background-color: #3c3836 !important;
+    color: #bdae93 !important;
+}
+
+/* All quick setting buttons */
+.quick-settings .quick-toggle,
+.quick-settings .quick-menu-toggle,
+.quick-settings .quick-toggle-arrow-button {
+    background-color: #665c54 !important;
+    color: #bdae93 !important;
+    border-color: transparent !important;
+    box-shadow: none !important;
+}
+
+/* Active buttons */
+.quick-settings .quick-toggle:checked {
+    background-color: #7c6f64 !important;
+    color: #bdae93 !important;
+}
+
+/* Hover */
+.quick-settings .quick-toggle:hover,
+.quick-settings .quick-toggle-arrow-button:hover {
+    background-color: #7c6f64 !important;
+    color: #bdae93 !important;
+}
+
+/* Icons and labels */
+.quick-settings StIcon,
+.quick-settings .quick-toggle-label,
+.quick-settings .quick-toggle-arrow {
+    color: #bdae93 !important;
+}
+
+/* Sliders */
+.quick-settings .quick-slider {
+    color: #bdae93 !important;
+}
+
+.quick-settings .quick-slider .slider {
+    -barlevel-background-color: #504945;
+    -barlevel-active-background-color: #a89984;
+}
+
+/* Expanded menus */
+.quick-settings .quick-toggle-menu {
+    background-color: #32302f !important;
+    color: #bdae93 !important;
+}
+
+.quick-settings .quick-toggle-menu StIcon {
+    color: #bdae93 !important;
+}
+
