@@ -29,3 +29,24 @@
   background-color: #32302f !important;
   color: #a9b665 !important;
 }
+
+/* Simple Pleasures / maximized window buttons on the top bar */
+#panel .panel-button .window-button,
+#panel .panel-button StButton,
+#panel .panel-button StIcon {
+  color: #d4be98 !important;
+  icon-size: 13px !important;
+}
+
+#panel .panel-button StButton:hover,
+#panel .panel-button .window-button:hover {
+  background-color: #282828 !important;
+  color: #ea6962 !important;
+  border-radius: 4px !important;
+}
+
+#panel .panel-button StButton:active,
+#panel .panel-button .window-button:active {
+  background-color: #32302f !important;
+  color: #a9b665 !important;
+}
